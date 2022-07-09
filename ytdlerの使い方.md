@@ -11,4 +11,4 @@ ytdlerの本体をダウンロードします。
 ## 2.1 - 設定ファイルを起動
 展開したフォルダ内の**config.bat**(拡張子を表示してない場合は**config**)を起動してください。
 ### 2.1.1 - ダウンロード先フォルダの設定
-![リリース-1](https://cdn.cieldev.net/ytdler-docs/config-1.png) 
+![リリース-1](https://cdn.cieldev.net/ytdler-docs/config1.png) 
