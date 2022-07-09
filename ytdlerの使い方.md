@@ -2,5 +2,5 @@
 > 本項ではダウンロード、展開の方法を掲載しています。
 ## 1.1 - ダウンロード
 ytdlerをダウンロードします。  
-[ここ](https://github.com/cieldev/ytdler/releases)のLastestをダウンロードします。  
+[ここ](https://github.com/cieldev/ytdler/releases/latest)の下のファイル一覧から**Sauce code(zip)**をクリックしてダウンロードします。  
 ![リリース-1](https://cdn.cieldev.net/ytdler-docs/release-1.png)
