@@ -1,4 +1,6 @@
 # 1 - 準備編
 > 本項ではダウンロード、展開の方法を掲載しています。
 ## 1.1 - ダウンロード
-ytdlerをダウンロードします。
+ytdlerをダウンロードします。  
+[ここ](https://github.com/cieldev/ytdler/releases)のLastestをダウンロードします。  
+![リリース-1](https://cdn.cieldev.net/ytdler-docs/release-1.png)
