@@ -3,4 +3,8 @@
 ## 1.1 - ダウンロード
 ytdlerの本体をダウンロードします。  
 [ここ](https://github.com/cieldev/ytdler/releases/latest)の下のファイル一覧から**Souce code(zip)**をクリックしてダウンロードします。  
-![リリース-1](https://cdn.cieldev.net/ytdler-docs/release-1.png)
+![リリース-1](https://cdn.cieldev.net/ytdler-docs/release-1.png)  
+## 1.2 - zip展開
+ダウンロードしたzipを展開してください。
+展開方法などはここでは解説しません.
+> [ファイルを圧縮および展開する](https://support.microsoft.com/ja-jp/windows/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E5%9C%A7%E7%B8%AE%E3%81%8A%E3%82%88%E3%81%B3%E5%B1%95%E9%96%8B%E3%81%99%E3%82%8B-8d28fa72-f2f9-712f-67df-f80cf89fd4e5#:~:text=1%20%E3%81%A4%E3%81%AE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%BE%E3%81%9F%E3%81%AF%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC,%E6%8C%87%E7%A4%BA%E3%81%AB%E5%BE%93%E3%81%A3%E3%81%A6%E6%93%8D%E4%BD%9C%E3%81%97%E3%81%BE%E3%81%99%E3%80%82) by Microsoft
